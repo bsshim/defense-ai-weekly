@@ -1,0 +1,11 @@
+{
+  "briefing_id": "uam-aam-2026-W48",
+  "collected_at": "2026-11-29",
+  "window": { "from": "2026-11-23", "to": "2026-11-29" },
+  "items": [],
+  "excluded_out_of_window": [
+    { "title": "고양시, 킨텍스 인근 UAM 테스트센터·버티포트 구축 — 국비 202억원 투입, 버티·스카이드라이브와 MOU", "outlet": "Seoul Economic Daily (en.sedaily.com)", "date": "2026-11-05", "url": "https://en.sedaily.com/society/2026/11/05/goyang-to-build-uam-test-center-vertiport-at-kintex", "note": "발표일(11.5)이 수집 창(11.23~11.29) 밖. 2027~2028년 시범 운용 목표로 국내 지자체 인프라 선점 사례라 지속 모니터링." },
+    { "title": "플로리다 교통부(FDOT)·일렉트라, eIPP 중부 플로리다 비행시험 11월 중 착수 예정", "outlet": "AIN FutureFlight / DOT", "date": "2026-10-30", "url": "https://www.ainonline.com/aviation-news/futureflight/2026-10-30/joby-and-beta-kick-florida-eipp-flights", "note": "조비·베타는 10.30 플로리다 eIPP 비행을 시작했고, 일렉트라는 '11월 중' 올랜도-탬파-스페이스코스트-선트랙스 노선 비행시험을 계획한다고 보도됨. 실제 착수 일자가 수집 창(11.23~11.29) 내인지 확인되지 않아 제외, 다음 주 재확인 필요." },
+    { "title": "아처 에비에이션, 보잉 위스크·인사이투·스카이그리드 인수 — 연내 종결 목표(9.24 HSR 대기기간 만료)", "outlet": "Archer Aviation IR (Q3 2026 실적자료)", "date": "2026-11-09", "url": "https://investors.archer.com/news/news-details/2026/Archer-Announces-Q3-2026-Results-Receives-FAA-Market-Survey-Certificate-Unlocking-LA-Operations-and-Boeing-Deal-Close-Imminent/default.aspx", "note": "11.9 실적발표에서 '거래 종결 임박(close imminent)'으로 언급됐으나 수집 창 내 종결 발표는 확인되지 않음. 전주 브리핑 모니터링 대상에서 이어지는 항목으로 다음 주 재확인 필요." }
+  ]
+}
