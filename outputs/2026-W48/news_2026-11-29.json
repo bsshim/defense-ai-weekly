@@ -1,0 +1,37 @@
+{
+  "briefing_id": "defense-ai-2026-W48",
+  "collected_at": "2026-11-29",
+  "window": { "from": "2026-11-23", "to": "2026-11-29" },
+  "items": [
+    {
+      "id": 1,
+      "category": 4,
+      "region": "미국·중국",
+      "title": "트럼프-시진핑, AI의 '주요 군사작전' 독자 승인 금지 원칙 재확인",
+      "outlet": "TechRadar (베센트 美재무장관 CNBC 발언 인용)",
+      "date": "2026-11-28",
+      "url": "https://www.techradar.com/pro/us-government-says-trump-and-xi-both-believe-humans-should-always-be-involved-in-any-military-decisions-made-by-ai",
+      "summary": "미 재무장관 스콧 베센트가 CNBC에서, 9월 선전(深圳) 트럼프-시 정상회담에서 도출된 이해에 따라 AI가 주요 군사작전을 독자적으로 승인해서는 안 된다는 데 양국이 동의했다고 밝혔다.",
+      "evidence": "베센트는 \"AI should not independently authorize major military operations\"라고 말한 것으로 보도됐다. 다만 양측이 무엇이 '주요 군사작전'에 해당하는지, 어느 수준의 인간 개입이 합의를 충족하는지는 아직 규정하지 않았다고 보도됨 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "미중 양국이 2024년 핵무기 발사 관련 인간통제 선언을 넘어, AI의 '주요 군사작전' 전반에 대한 인간통제 원칙을 처음으로 공개 재확인한 것으로, 세부 기준 설정 여부가 향후 실효성을 가를 변수로 지목된다."
+    },
+    {
+      "id": 2,
+      "category": 4,
+      "region": "유럽(폴란드)",
+      "title": "폴란드, 팔란티어와 5년·3억달러 규모 AI 전장플랫폼 '새턴' 계약 체결",
+      "outlet": "Notes from Poland 등 다수 매체",
+      "date": "2026-11-27",
+      "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/",
+      "summary": "폴란드 국방부가 11월 27일 팔란티어의 메이븐 스마트시스템 기반 AI 전장관리 플랫폼(현지 암호명 '새턴')을 5년간 전군에 도입하는 계약을 체결했다.",
+      "evidence": "계약 규모는 약 12억 즐로티(약 3억달러)·기간 5년으로 보도됨. 폴란드 국방장관은 서버·암호키·데이터를 폴란드군이 직접 보유한다고 밝혔다고 전해졌으며, 발표 당일 팔란티어 주가는 전일 대비 약 5% 올라 172.17달러로 마감했다고 보도됨 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "나토 동부 최전선국이 미국산 AI 전장플랫폼을 전군 표준으로 채택하면서, 데이터 주권 논란과 바르샤바 내 반대 시위도 함께 불거졌다."
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "Shield AI-Destinus, Hivemind AI를 우크라이나 지원용 Ruta 순항미사일·Hornet 대드론로켓에 통합", "outlet": "Defense Express 등", "date": "2026-11-20", "url": "https://dev.ua/en/news/ruta-cruise-missiles-and-hornet-anti-aircraft-drones-will-receive-combat-ai", "note": "7일 창(11.23~11.29) 밖 — 통합 시험은 2026년 중 예정, 후속 확인 필요" },
+    { "title": "코난테크놀로지, 국방정보분석 AI '아르고-X' 제5회 국방AI서밋에서 공개 — 12월 정식 출시 예정", "outlet": "ZDNet Korea·byline.network", "date": "2026-11-13", "url": "https://zdnet.co.kr/view?no=20261113102516", "note": "7일 창 밖 — 12월 정식 출시 여부 다음 주 이후 확인 필요" },
+    { "title": "NATO, 동맹국 신속 구매를 위한 대드론(Counter-UAS) 마켓플레이스 개설 — Drone Edge 산하 400억달러 5개년 투자 공약의 일환", "outlet": "NATO 공식 발표", "date": "2026-11-05", "url": "https://nato.int/en/news-and-events/articles/news/2026/11/05/nato-accelerates-procurement-for-counter-drone-technologies", "note": "7일 창 밖 — 최초 구매 실적 후속 확인 필요" },
+    { "title": "美 자율전쟁사령부(AUTOWARCOM) 4성 지휘관 인선 지속 미확정 (10/14 논의 기준)", "outlet": "Stars and Stripes 등", "date": "2026-10-14", "url": "https://www.stripes.com/branches/army/2026-10-14/hegseth-ausa-autonomous-warfare-panel-protest-23153248.html", "note": "7일 창 밖 — 2027년 10월 가동 목표, 지휘관 인선 여부 지속 모니터링" }
+  ]
+}
