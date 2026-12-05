@@ -1,0 +1,72 @@
+{
+  "briefing_id": "uam-aam-2026-W49",
+  "collected_at": "2026-12-06",
+  "window": { "from": "2026-11-30", "to": "2026-12-06" },
+  "items": [
+    {
+      "id": 1,
+      "category": 1,
+      "region": "미국",
+      "title": "아처 에비에이션 'Midnight', LA28 올림픽 앞두고 로스앤젤레스서 유인비행 착수",
+      "outlet": "Archer Aviation (투자자 발표) / Stocktwits",
+      "date": "2026-11-30",
+      "url": "https://investors.archer.com/news/news-details/2026/Archers-Midnight-Electric-Air-Taxi-Begins-Flying-in-Los-Angeles/default.aspx",
+      "summary": "아처 에비에이션의 'Midnight' eVTOL이 11월 30일 로스앤젤레스에서 첫 유인 비행을 완료하며 2028 LA 올림픽을 앞둔 현지 비행시험 캠페인에 착수했다. 향후 수 주~수개월간 호손 공항을 거점으로 지역 내 여러 공항을 오가는 비행이 이어질 예정이다.",
+      "evidence": "\"Archer's Midnight air taxi completed its first piloted flight in Los Angeles, kicking off the company's flight test campaign in the city ahead of the LA28 Games\" · \"Flights will operate from Hawthorne Airport to airports across the region over the coming weeks and months\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "미국 내 상용화 시점이 2027년으로 미뤄진 가운데, 올림픽 등 대형 이벤트를 계기로 한 현지 실증이 상용 전환 전 신뢰 확보 수단으로 활용되고 있음을 보여줌"
+    },
+    {
+      "id": 2,
+      "category": 3,
+      "region": "국제(태국)",
+      "title": "ICAO, 제2차 첨단항공모빌리티(AAM) 심포지엄 방콕서 개최 — '방콕 성명' 채택",
+      "outlet": "ICAO",
+      "date": "2026-12-01",
+      "url": "https://www.icao.int/sites/default/files/Meetings/AAM2026/ICAO-AAM-2026-Bangkok-Statement-on-Advanced-Air-Mobility.pdf",
+      "summary": "국제민간항공기구(ICAO)가 12월 1일~3일 태국 방콕 IMPACT 아레나에서 제2차 AAM 심포지엄을 열고, 각국 정부·항공당국 간 다층적 협력을 촉구하는 '방콕 성명'을 12월 1일 발표했다. 2024년 심포지엄의 '행동촉구' 문서를 잇는 후속 문건이다.",
+      "evidence": "\"Presented on 1 December 2026 at the ICAO AAM 2026 Symposium in Bangkok, Thailand\" · 심포지엄은 2026년 12월 1일~3일 방콕 IMPACT 아레나에서 개최 (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "국가·지역·지방정부 간 다층적 규제 조율을 국제기구 차원에서 공식 촉구한 것으로, 각국의 UAM/AAM 법제 정비 속도에 영향을 줄 수 있는 규범적 기준점"
+    },
+    {
+      "id": 3,
+      "category": 5,
+      "region": "미국",
+      "title": "아처 에비에이션, 미드웨스트 ATC와 협력 — AI 기반 'ZEE' 모델로 항공관제 지원",
+      "outlet": "Archer Aviation (투자자 발표) / GreenStockNews",
+      "date": "2026-12-01",
+      "url": "https://investors.archer.com/news/news-details/2026/Midwest-ATC-to-Arm-Its-Air-Traffic-Controllers-with-Enhanced-Airspace-Intelligence-Powered-by-Archers-ZEE-AI-Model/default.aspx",
+      "summary": "미드웨스트 항공교통관제서비스(Midwest ATC)가 아처 에비에이션의 'ZEE' AI 파운데이션 모델을 도입해 관제사 업무를 지원하기로 했다. 현재 수동으로 음성 기록을 재생·분석하는 사고조사·교육 업무에 AI 기반 인사이트를 적용한다.",
+      "evidence": "\"Midwest Air Traffic Control Service, Inc. plans to use Archer's ZEE AI foundation model for its controllers\" · \"The AI-powered insights will streamline work that today depends on manually replaying audio, such as incident investigations and training\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "eVTOL 제작사가 항공관제 업무용 AI 소프트웨어까지 사업 영역을 넓히는 사례로, 저고도 교통량 증가에 대응하는 관제 자동화·AI 접목이 기체 인증과 병행해 진행되고 있음을 시사"
+    },
+    {
+      "id": 4,
+      "category": 4,
+      "region": "미국",
+      "title": "아처 에비에이션, 보잉 위스크·인사이투·스카이그리드 인수 종결 — 보잉, 지분 16.5% 확보한 최대주주로",
+      "outlet": "Archer Aviation (투자자 발표) / AIN FutureFlight / AvWeb / ASDNews",
+      "date": "2026-12-01",
+      "url": "https://investors.archer.com/news/news-details/2026/Archer-Closes-Acquisition-of-Boeings-Wisk-Insitu-and-SkyGrid-Adding-Significant-Revenue-Generating-Operations-to-Its-Business/default.aspx",
+      "summary": "아처 에비에이션이 12월 1일(화) 보잉의 자율비행 eVTOL 자회사 위스크(Wisk Aero)와 인사이투(Insitu), 스카이그리드(SkyGrid) 인수를 종결했다고 12월 2일 밝혔다. 보잉은 대가로 아처 클래스A 주식 약 1억5530만 주(지분 약 16.5%)를 받아 아처의 최대주주가 됐다. 아부다비 내 보잉 자회사 인수는 현지 규제 승인 절차가 남아 별도로 추후 종결될 예정이다.",
+      "evidence": "\"Archer closed the acquisition on Tuesday, December 1, 2026\" · \"Boeing received about 155.3 million Archer Class A shares, and the stake works out to roughly 16.5% of Archer after the deal\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "8월 발표된 M&A가 반독점 심사를 거쳐 실제 종결되면서 아처가 자율비행·화물·국방 영역까지 포괄하는 종합 항공우주 플랫폼으로 사업을 확장했으며, 보잉이 eVTOL 상장사의 최대주주가 되는 자본 재편이 현실화됨"
+    },
+    {
+      "id": 5,
+      "category": 1,
+      "region": "미국/국제",
+      "title": "2026년 연말 결산: 올 한 해도 eVTOL FAA 형식인증 '0건'·유상 승객 '0명'",
+      "outlet": "AIN FutureFlight / Leeham News",
+      "date": "2026-12-01",
+      "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-01/year-evtols-2026-brought-real-routes-no-fares",
+      "summary": "AIN FutureFlight(12.1)와 Leeham News(12.3)가 각각 발표한 연말 결산 기사는, 2026년 한 해 동안 미국에서 FAA 형식인증을 받은 eVTOL이 한 건도 없었고 유상 승객을 태운 상용 서비스도 전혀 시작되지 못했다고 평가했다. 조비·베타 등의 인증 목표는 거듭 2027년으로 지연됐다.",
+      "evidence": "\"no eVTOL has earned FAA type certification\" · \"nobody bought an eVTOL air taxi ticket in 2026\" (AIN FutureFlight, 12.1 / Leeham News, 12.3) (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "버티포트·노선 등 지상 인프라와 실증 비행은 한 해 동안 가시적으로 늘었지만, 실제 유상 상용 서비스 개시는 또다시 다음 해로 넘어가며 '인증 지연'이 업계 전반의 구조적 리스크로 재확인됨"
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "방콕항공, ICAO AAM 심포지엄서 태국 내 63개 eVTOL 노선 타당성 조사 결과 공개", "outlet": "aerotelegraph.com", "date": "불명확(2026-12 초 추정)", "url": "https://www.aerotelegraph.com/ticker/bangkok-airways-prueft-63-moegliche-flugtaxi-strecken/h36nnht", "note": "ICAO 심포지엄(12.1~12.3) 기간 중 발표된 것으로 추정되나 정확한 보도일자를 확인하지 못해 제외. 투자 결정 및 상용화 일정 미정 상태" },
+    { "title": "EHang, 스리랑카 콜롬보에서 남아시아 최초 유인 탑승 eVTOL 비행", "outlet": "DroneXL / Aviation News Europe", "date": "2026-11-13", "url": "https://dronexl.co/2026/11/13/ehang-eh216-s-sri-lanka-first-human-carrying-flights/", "note": "수집 창(11.30~12.06) 이전 보도로 창 밖" },
+    { "title": "아처 에비에이션 주가 등 eVTOL 대표주 11월 하순 변동성 확대(동반 급락 후 반등)", "outlet": "247wallst.com / Webull", "date": "불명확(11월 하순 추정)", "url": "https://www.webull.com/news/15980041496716288", "note": "정확한 보도일자를 특정하지 못해 제외, 동향은 지속 모니터링" }
+  ]
+}

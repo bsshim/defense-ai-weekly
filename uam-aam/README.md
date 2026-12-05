@@ -32,6 +32,7 @@ HWPX 빌더는 repo 루트 `vendor/public-doc-to-hwpx/` 를 국방 AI 프로젝�
 
 | 주차 | 생성일 | 창 | 건수 | 산출물 |
 |------|--------|-----|------|--------|
+| 2026-W49 | 2026-12-06 | 11-30 ~ 12-06 | 5 | [news](outputs/2026-W49/news_2026-12-06.json) · [briefing](outputs/2026-W49/briefing_2026-12-06.md) · [hwpx](outputs/2026-W49/briefing_2026-12-06.hwpx) |
 | 2026-W48 | 2026-11-29 | 11-23 ~ 11-29 | 0 | [news](outputs/2026-W48/news_2026-11-29.json) · [briefing](outputs/2026-W48/briefing_2026-11-29.md) · [hwpx](outputs/2026-W48/briefing_2026-11-29.hwpx) |
 | 2026-W47 | 2026-11-22 | 11-16 ~ 11-22 | 5 | [news](outputs/2026-W47/news_2026-11-22.json) · [briefing](outputs/2026-W47/briefing_2026-11-22.md) · [hwpx](outputs/2026-W47/briefing_2026-11-22.hwpx) |
 | 2026-W46 | 2026-11-15 | 11-09 ~ 11-15 | 5 | [news](outputs/2026-W46/news_2026-11-15.json) · [briefing](outputs/2026-W46/briefing_2026-11-15.md) · [hwpx](outputs/2026-W46/briefing_2026-11-15.hwpx) |
