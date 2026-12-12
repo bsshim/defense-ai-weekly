@@ -1,0 +1,96 @@
+{
+  "briefing_id": "uam-aam-2026-W50",
+  "collected_at": "2026-12-13",
+  "window": { "from": "2026-12-07", "to": "2026-12-13" },
+  "items": [
+    {
+      "id": 1,
+      "category": 1,
+      "region": "미국/UAE",
+      "title": "아처 에비에이션, UAE 민간항공규제청(GCAA)으로부터 eVTOL 최초 '설계조직 승인(DOA)' 획득",
+      "outlet": "Archer Aviation (투자자 발표) / Urban Air Mobility News / GlobalAir",
+      "date": "2026-12-10",
+      "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx",
+      "summary": "아처 에비에이션이 12월 10일, UAE 민간항공규제청(GCAA)으로부터 eVTOL 기체로는 최초로 '설계조직 승인(Design Organization Approval)'을 획득했다고 밝혔다. 승인일 자체는 12월 1일이며, 올해 5월 발표된 '제한형 형식증명(RTC)' 프로그램의 일환으로 Midnight 기체 설계 작업에 적용된다.",
+      "evidence": "\"Archer is the first company ever to receive a Design Organization Approval (DOA) from the GCAA for an eVTOL aircraft\" · GCAA 부국장 Aqeel Al Zarouni의 승인 발표 인용 (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "미국 FAA 인증이 지연되는 가운데 UAE가 제한형 형식증명이라는 대안적 트랙으로 상용화 속도를 높이고 있음을 보여주는 사례"
+    },
+    {
+      "id": 2,
+      "category": 1,
+      "region": "중국",
+      "title": "오토플라이트, 에어쇼차이나 2026서 5톤급 eVTOL 'V5000 매트릭스' 여객형 최초 공개",
+      "outlet": "Electrive / CnEVPost / CarNewsChina",
+      "date": "2026-12-08",
+      "url": "https://electrive.com/2026/12/08/flying-taxi-developer-autoflight-unveils-new-passenger-cabin",
+      "summary": "중국 오토플라이트가 12월 8일 주하이 에어쇼차이나 2026에서 1+9석 규모의 'V5000 매트릭스' 여객형 캐빈을 처음 공개했다. 완전 전동형은 최대 250km, 하이브리드형은 최대 1,500km 주행이 가능하며 모두 CATL의 항공용 배터리 시스템을 탑재한다.",
+      "evidence": "AutoFlight unveils the passenger version of its 5-ton V5000 Matrix at Airshow China 2026, all-electric range 250km / hybrid range 1,500km (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "중국이 5톤급 대형 eVTOL의 여객형 캐빈까지 공개하며 완성차 수준의 상용화 준비 단계에 근접했음을 시사, 가격·출시일은 아직 미공개"
+    },
+    {
+      "id": 3,
+      "category": 1,
+      "region": "영국/EU",
+      "title": "버티컬 에어로스페이스, 英 CAA·EASA 공동 'Valo' 형식인증 기준(CRI A-01UK) 확보",
+      "outlet": "Vertical Aerospace (투자자 발표) / Airframer / Urban Air Mobility News / Aerospace Testing International",
+      "date": "2026-12-08",
+      "url": "https://www.airframer.com/news/release/vertical-aerospace-advances-valo-certification-programme-with-joint-caa-easa",
+      "summary": "버티컬 에어로스페이스가 12월 8일, 英 민간항공청(CAA)과 EASA가 공동으로 발행한 인증검토항목(CRI A-01UK)을 통해 전동식 'Valo' 기체의 형식인증 기준을 확보했다고 밝혔다. CAA가 주도하는 영국 형식인증과 EASA의 동시 검증(concurrent validation)을 위한 공통 프레임워크다.",
+      "evidence": "\"the first issue of a joint CRI A-01\" · CAA·EASA 공동 발행 CRI A-01UK, Valo는 CAA·EASA SC-VTOL 'Enhanced Category' 기준 적용 (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "영-EU 양대 규제기관이 단일 인증 기준으로 공동 작업하는 선례로, 각국 개별 인증에 따른 중복 비용·지연을 줄이는 모델을 제시"
+    },
+    {
+      "id": 4,
+      "category": 1,
+      "region": "브라질",
+      "title": "이브 에어모빌리티, 브라질 개발은행(BNDES)·엠브라에르 관계자 대상 eVTOL 시제기 비행 시연",
+      "outlet": "Finintech Times(요약) / ASDNews / economicnewsbrasil.com",
+      "date": "2026-12-08",
+      "url": "https://thefintechtimes.com/fintech/eve-air-mobility-demos-evtol-prototype-bndes-brazil",
+      "summary": "이브 에어모빌리티가 12월 8일 브라질 상파울루주 엠브라에르 가비앙 페이쇼투 시설에서 BNDES(브라질개발은행)·엠브라에르 이사회·고객 관계자들을 초청해 엔지니어링 시제기 실비행을 시연했다. 2025년 12월 첫 비행 이후 누적 70회 이상 비행·170개 이상 시험 항목을 검증했다고 밝혔다.",
+      "evidence": "\"about US$12.6 billion in commercial negotiations\" · 누적 70여 회 비행, 170여 개 시험 포인트 검증, 2026년 내 완전 전환비행(full transition) 완료 목표 (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "투자은행·지분투자자(BNDES 지분 약 4%) 대상 실비행 시연이 자금조달과 기체 신뢰도 확보를 동시에 노리는 전략으로 활용되고 있음을 보여줌"
+    },
+    {
+      "id": 5,
+      "category": 3,
+      "region": "한국",
+      "title": "국토교통부, 제10차 UAM 팀코리아 본협의체 개최 — '초기 시범운용모델'·'네오 K-UAM 그랜드챌린지(Neo GC)' 추진계획 논의",
+      "outlet": "SBS(요약, supple.kr) / 헤럴드경제",
+      "date": "2026-12-07",
+      "url": "https://supple.kr/news/cmxcn7pv5vrhwdgw0nzackgyd",
+      "summary": "국토교통부가 12월 8일 서울 코엑스마곡에서 제10차 UAM 팀코리아 본협의체를 열고 'UAM 초기 시범운용모델 운영기준'과 기존 K-UAM 그랜드챌린지를 지역 상용화 실증으로 확대 개편한 '네오 K-UAM 그랜드챌린지(Neo GC)' 추진계획을 논의한다고 7일 밝혔다. 2028년 공공 UAM 서비스 개시가 목표다.",
+      "evidence": "\"국토교통부는 내일(8일) 서울 강서구 코엑스마곡에서 제10차 UAM 팀코리아 본협의체를 열고 초기 시범운용모델과 '네오 K-UAM 그랜드챌린지(Neo GC)' 추진계획을 논의한다고 오늘(7일) 밝혔다\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "기존 '기술실증' 중심이던 그랜드챌린지를 '지역 상용화' 실증으로 넓히며 2028년 상용화 목표를 뒷받침하는 제도적 기반을 구체화"
+    },
+    {
+      "id": 6,
+      "category": 4,
+      "region": "국제(미국·중국)",
+      "title": "Aviation Week AAM 종합지수, 주간(~12.8) 약 3% 하락 — 이항(EHang) 9.9%↓ 주도",
+      "outlet": "Aviation Week",
+      "date": "2026-12-08",
+      "url": "https://aviationweek.com/aerospace/advanced-air-mobility/aam-stock-composite-slipped-nearly-3-last-week",
+      "summary": "Aviation Week의 AAM(첨단항공모빌리티) 종합 주가지수가 12월 8일 마감 기준 전주 대비 약 3% 하락하며 미국 주요 지수 수익률을 밑돌았다. 지수 내 최고가 종목인 이항(EHang) 주가가 9.9% 급락(16.47달러)하며 지수 하락을 주도했다.",
+      "evidence": "\"the AAM Stock Composite slipped nearly 3% during the week ended Dec. 8\" · \"EHang... declined 9.9% to $16.47\" (스니펫 기준, 원문 미검증, 전문은 구독 필요)",
+      "why_it_matters": "FAA 인증 지연·2026년 유상 상용화 '0건' 평가가 이어지는 가운데 투자자들의 단기 피로감이 주가에 반영되고 있음을 시사"
+    },
+    {
+      "id": 7,
+      "category": 5,
+      "region": "중국",
+      "title": "CATL, 350Wh/kg 응축형(condensed-state) 항공 배터리로 세계 최초 5톤급 eVTOL 열전파 비확산 시험 통과",
+      "outlet": "CarNewsChina / CnEVPost",
+      "date": "2026-12-08",
+      "url": "https://carnewschina.com/2026/12/08/catls-350-wh-kg-condensed-state-battery-powers-worlds-first-5-ton-evtol",
+      "summary": "CATL의 셀 단위 에너지밀도 350Wh/kg 응축형 배터리가 오토플라이트 'V5000 매트릭스' 기체 하부(9㎡ 미만 설치 공간)에 탑재되어 인접 셀 간 열전파 비확산(thermal propagation non-propagation) 시험을 통과했다고 밝혔다. CATL은 오토플라이트 지분 38.2%를 보유하고 있다.",
+      "evidence": "\"CATL's condensed battery provides a cell-level energy density of 350 Wh/kg\" · 이착륙 시 1,500kW 이상 출력 요구 충족, 듀얼 인접 셀 열전파 비확산 시험 통과 (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "항공용 배터리의 안전성(열폭주 비확산)과 에너지밀도를 동시에 끌어올린 사례로, 대형 eVTOL 상용화의 핵심 제약인 배터리 성능·안전 기준을 실증"
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "이항(EHang), 2026년 3분기 실적 발표 예정", "outlet": "ChinaTechNews / Finviz", "date": "2026-12-15", "url": "https://www.chinatechnews.com/2026/12/10/134700-ehang-to-report-third-quarter-2026-unaudited-financial-results-on-tuesday-december-15-2026", "note": "실적 발표일이 수집 창(12.7~12.13) 다음 주인 12.15로 창 밖, 차주 모니터링 대상" },
+    { "title": "조비 에비에이션, 두바이서 무인승객 테스트비행 '거의 매일' 재개", "outlet": "Gulf News(GITEX 2026 인터뷰)", "date": "불명확(12월 초 추정)", "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263", "note": "담당자가 '12월 초 재개'라고만 언급해 정확한 보도일자를 특정하지 못해 제외, 상용서비스·버티포트 분야 후속 모니터링 대상" },
+    { "title": "'네오 K-UAM 그랜드챌린지(Neo GC)' 공식 출범 및 '파트너링 데이' 개최", "outlet": "헤럴드경제 / 국토교통부", "date": "불명확(12월 중 예정)", "url": "https://biz.heraldcorp.com/article/10930107", "note": "국토부가 12월 중 공식 출범 및 파트너링 데이 개최를 예고했으나 정확한 날짜·개최 여부가 이번 수집 창에서 확인되지 않아 제외, 다음 주 확인 필요" }
+  ]
+}
