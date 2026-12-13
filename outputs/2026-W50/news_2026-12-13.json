@@ -1,0 +1,109 @@
+{
+  "briefing_id": "defense-ai-2026-W50",
+  "collected_at": "2026-12-13",
+  "window": { "from": "2026-12-07", "to": "2026-12-13" },
+  "items": [
+    {
+      "id": 1,
+      "category": 3,
+      "region": "우크라이나·러시아",
+      "title": "우크라이나, AI 유도 요격드론으로 러시아 제트동력 '게란-5'를 세계 최초로 정면 격추",
+      "outlet": "Kyiv Independent · Militarnyi · Army Inform 등",
+      "date": "2026-12-08",
+      "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+      "summary": "우크라이나 국방부는 12월 8일, 미국·우크라이나 합작사 Perennial Autonomy(브레이브1 지원)의 AI 유도 요격드론이 러시아의 제트동력 공격드론 '게란-5'를 정면(head-on) 교전으로 최초로 격추했다고 발표했다.",
+      "evidence": "브레이브1은 통상 요격드론이 목표물보다 최소 20% 빨라야 하는 후방 추적 방식과 달리, 이번에는 AI가 인간의 반응속도로는 불가능한 초고속 정면 교전을 수행했다고 밝혔다. 브레이브1은 이후 Kyiv Independent에 해당 요격기가 'Merops AS4' 드론이라고 확인했으나 일부 매체는 구체 기종이 공개되지 않았다고 보도함 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "후방 추적 없이 AI가 고속·정면 교전까지 자율 수행한 최초 사례로, 대드론 요격체계의 교전 범위와 속도 기준이 AI 중심으로 재편되고 있음을 보여준다."
+    },
+    {
+      "id": 2,
+      "category": 1,
+      "region": "미국",
+      "title": "록히드마틴, 'Lion Swarm Autonomy'로 30기 이상 드론 군집 자율비행 시연 — 美국방부 'Project Agincourt' 연계",
+      "outlet": "Lockheed Martin(공식 발표) · Aviation News 등",
+      "date": "2026-12-10",
+      "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+      "summary": "록히드마틴이 12월 10일, 자체 'Lion Swarm Autonomy' 소프트웨어로 쿼드콥터·고정익 등 30기 이상의 소형 무인기를 5개 임무에 걸쳐 조율하는 시연을 발표했다. 1명의 운용자가 다수 드론을 지휘하며 상황 변화에 맞춰 자율 적응했다.",
+      "evidence": "보도자료는 타격은 여전히 운용자 승인을 거친다고 명시했으며, 이번 시연이 미 국방부(Department of War)가 산업계에 요구하는 '계층형 자율성(layered autonomy)' 과제인 'Project Agincourt'와 연계된다고 밝혔다. Breaker Industries의 음성제어 소프트웨어와 Swarmer의 FPV 타격 기술이 시연에 포함됐다고 전함 (공식 보도자료 기준).",
+      "why_it_matters": "미 국방부가 주도하는 자율전쟁 프로그램(Project Agincourt)에 주요 방산업체가 구체적 기술 성과로 대응하고 있음을 보여주며, '운용자 1인-다수 드론' 지휘구조가 실전 프로그램 단계로 이행 중임을 시사한다."
+    },
+    {
+      "id": 3,
+      "category": 4,
+      "region": "영국",
+      "title": "英 국방부, 아파치 '충성스런 윙맨' 자율드론 개발사로 Anduril UK 선정 — 2,700만 파운드 계약",
+      "outlet": "UK Defence Journal · Breaking Defense · The Aviationist 등",
+      "date": "2026-12-10",
+      "url": "https://ukdefencejournal.org.uk/anduril-uk-picked-to-build-apache-loyal-wingman-drones/",
+      "summary": "영국 국방부(MoD)가 12월 10일, 'Project NYX' 사업 하에 AH-64E 아파치 공격헬기와 함께 운용할 자율 '충성스런 윙맨' 드론의 프로토타입·자율비행 소프트웨어 개발사로 Anduril UK를 선정, 2,700만 파운드 규모 계약을 체결했다고 보도됐다.",
+      "evidence": "보도에 따르면 해당 드론은 정찰·표적탐지·타격·전자전 임무를 수행하며, 2030년까지 아파치와 함께 운용하는 것이 목표다. 영국에 등록된 업체만 입찰할 수 있었고 전체 작업의 90% 이상을 영국 내에서 수행해야 하는 조건이 붙었으며, 이전 경쟁에서 리오나르도·록히드마틴 UK·BAE시스템즈 등이 탈락한 것으로 전해짐 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "유럽 주요국이 자국 방산 생태계를 조건으로 미국 자율드론 업체(Anduril)를 유무인 복합전투 사업의 핵심 파트너로 선정하는 흐름이 확산되고 있음을 보여준다."
+    },
+    {
+      "id": 4,
+      "category": 2,
+      "region": "중국",
+      "title": "中 CETC, 주하이 에어쇼서 트럭탑재형 AI 드론스웜 'ATLUSS-A180'(아틀라스) 수출형 공개",
+      "outlet": "South China Morning Post",
+      "date": "2026-12-08",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+      "summary": "중국국영 방산전자업체 CETC가 12월 7~13일 열린 주하이 에어쇼(제16회 중국국제항공우주박람회)에서 트럭 발사형 무인기 군집체계 'ATLUSS-A180(아틀라스)'의 수출형을 공개했다. 올해 3월 처음 전체 운용 과정이 공개된 체계의 수출 버전이다.",
+      "evidence": "SCMP는 지휘차량 한 대가 최대 96기의 드론 군집을 동시에 통제할 수 있다고 보도했으며, 모(母)체계인 'Swarm-2' 지상전투차량은 2024년 주하이 에어쇼에서 처음 공개됐다고 전함. 차량 한 대가 고정익 드론 48기를 탑재·발사할 수 있다는 보도도 있음 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "중국이 자국군 실전배치 체계의 수출형을 국제 에어쇼에서 공개함으로써, AI 드론스웜 수출경쟁이 미국·유럽뿐 아니라 중국 방산수출 전략의 핵심 품목으로 자리잡고 있음을 보여준다."
+    },
+    {
+      "id": 5,
+      "category": 4,
+      "region": "한국",
+      "title": "NC AI·현대로템·HD현대중공업·대한항공, K-DEX 2026서 '다영역 무인체계 AI 얼라이언스' 출범",
+      "outlet": "ZDNet Korea · news2day · 헤럴드경제 등",
+      "date": "2026-12-09",
+      "url": "https://zdnet.co.kr/view/?no=20261209135911",
+      "summary": "NC AI가 현대로템·HD현대중공업·대한항공과 함께 12월 9일 고양 킨텍스 K-DEX 2026에서 '다영역 무인체계 AI 얼라이언스'를 출범, 국방 소버린 AI 공동개발을 위한 전략적 업무협약(MOU)을 체결했다. 육·해·공 무인체계의 실시간 정보공유·연계운용을 위한 통합 AI 플랫폼 구축이 목표다.",
+      "evidence": "보도에 따르면 NC AI는 자체 피지컬AI 모델 '배키(VAETKI)'와 경량 비전·언어·행동(VLA) 모델, 3D 디지털트윈 기술로 무인체계 임무통제·전장관리 체계의 '두뇌' 역할을 맡으며, 현대로템은 K2 전차 후속 유무인복합전차와 K-DEX 2026에서 처음 공개된 중형 궤도형 무인로봇까지 적용 범위를 넓힐 계획이라고 전해짐 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "국내 AI 기업과 육·해·공 방산 3사가 처음으로 다영역 무인체계 통합 플랫폼을 위한 협의체를 구성하며, 국산 소버린 국방AI 생태계 구축이 기업 간 연합 단계로 진입했음을 보여준다."
+    },
+    {
+      "id": 6,
+      "category": 4,
+      "region": "한국",
+      "title": "제2회 미래국방전략위원회 — AI 기반 지휘통제 전환·자폭드론 신속확충 추진, 강신철 장관 \"AI, 핵 능가 억제력\"",
+      "outlet": "코리아타임스 · 헤럴드경제 · The Defense Post 등",
+      "date": "2026-12-08",
+      "url": "https://www.koreatimes.co.kr/southkorea/defense/20261208/korea-to-bolster-defense-power-centered-on-ai-space-unmanned-systems",
+      "summary": "국방부는 12월 8일 경기 고양 킨텍스(K-DEX 2026 연계)에서 대통령 직속 미래국방전략위원회 제2회 전체회의를 열고 '자력방위를 위한 군사력 건설 방향'을 발표했다. 인간 지휘관 중심 의사결정 구조를 AI 기반 지휘통제체계로 전환하고, FPV·한국형 장거리 자폭드론(K-루카스)·공격드론 등을 신속·대량 확보하는 방안이 제시됐다.",
+      "evidence": "강신철 국방부 장관은 \"AI 알고리즘의 결심 속도가 인간이 상상하는 것을 뛰어넘었고, 앞으로 AI는 핵을 능가하는 억제력이 될 것\"이라고 밝혔다. 위원회는 하드웨어 중심의 현행 획득체계가 AI 신속 도입을 가로막고 있다며 획득·제도 전반의 개편이 필요하다고 지적한 것으로 보도됨 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "한국군이 AI 기반 지휘통제·자폭드론 확충을 '국가 전환' 수준의 과제로 공식화하면서, 획득체계 개편 없이는 AI 도입 속도를 따라갈 수 없다는 문제의식이 정책 최상위 단계에서 공식 제기됐음을 보여준다."
+    },
+    {
+      "id": 7,
+      "category": 2,
+      "region": "한국",
+      "title": "K-DEX 2026, 초소형 유도탄 탑재 4족보행로봇·원격사격통제체계 결합 소형 무인차량 등 무인무기 공개",
+      "outlet": "YTN",
+      "date": "2026-12-08",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612082045335138",
+      "summary": "12월 8일 개막한 K-DEX 2026(기존 KADEX·DX KOREA 통합 전시회)에서 초소형 유도탄을 탑재한 4족보행로봇과 원격사격통제체계(RCWS)를 결합한 소형 무인차량 등 국내 무인 무기체계가 공개됐다.",
+      "evidence": "보도에 따르면 이번 전시회는 568개 방산기업과 45개국 해외 대표단이 참가해 12월 11일까지 나흘간 진행되며, 무인체계가 전시의 주요 테마로 다뤄졌다고 전해짐 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "소형 유도무장·사격통제체계를 결합한 저비용 무인전투체계가 국내 전시회 단계에서도 가시화되며, 보병·대대급 무인전투체계 전력화 논의가 구체적 하드웨어 수준으로 진전되고 있음을 보여준다."
+    },
+    {
+      "id": 8,
+      "category": 5,
+      "region": "미국·우크라이나",
+      "title": "美 DataShapesAI-우크라이나 General Cherry, AI 스펙트럼 인텔리전스 기반 대드론 기술 공동개발 파트너십 체결",
+      "outlet": "DroneXL · Militarnyi · Unmanned Airspace 등",
+      "date": "2026-12-08",
+      "url": "https://dronexl.co/2026/12/08/datashapesai-general-cherry-counter-uas-partnership/",
+      "summary": "미국 DataShapesAI(버지니아주 샬러츠빌)와 우크라이나 드론 제조사 General Cherry가 12월 8일, AI 기반 스펙트럼 분석 기술과 인터셉터 드론 기술을 결합한 차세대 대드론(C-UAS) 기술 공동개발 파트너십을 발표했다.",
+      "evidence": "양사는 Group 1~3급 무인기 위협을 대상으로 연구개발·기술협력·공동시연을 미국·우크라이나·동맹·우방국 수요에 맞춰 추진한다고 밝혔으며, 앞서 유마 사격장(Falcon Peak 26.2) 실험과 美 국토안보부 대상 오클라호마 시연에서 협력한 바 있다고 전해짐. General Cherry는 월 10만 기 이상의 인터셉터 생산능력과 우크라이나 200여개 여단 배치 실적을 보유하고 있다고 주장함 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "전장에서 검증된 우크라이나 대드론 기술과 미국 AI 스펙트럼 분석 기술의 결합이 미국·동맹국 대드론 체계 수출·실증으로 확장되는 흐름을 보여준다."
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "美 자율전쟁사령부(AUTOWARCOM) 4성 지휘관 인선 지속 미확정", "outlet": "Military Times·The War Zone 등", "date": "2026-09-30", "url": "https://www.militarytimes.com/news/your-military/2026/09/30/hegseth-announces-new-four-star-command-for-autonomous-warfare/", "note": "7일 창 밖 — 9월 30일 발표 이후 지휘관 인선 여부 이번 창에서도 확인되지 않음, 지속 모니터링" },
+    { "title": "코난테크놀로지, 국방정보분석 AI '아르고엑스(ARGO-X)' 12월 정식 출시 예정", "outlet": "ZDNet Korea 등", "date": "2026-11-13", "url": "https://zdnet.co.kr/view?no=20261113102516", "note": "7일 창 밖 — 11월 13일 국방AI서밋 공개, 12월 출시 예정이나 이번 창에서 실제 출시 발표 확인되지 않음" },
+    { "title": "美 NDAA 2027 자율무기 AI 조항, 상원 본회의 일정 여전히 미확정", "outlet": "Arms Control Association·Senate Armed Services 등", "date": "2026-06-10", "url": "https://www.armscontrol.org/act/2026-07/news/us-senate-panel-approves-ai-autonomous-weapons-rules", "note": "7일 창 밖 — 6월 상원군사위 통과 이후 본회의 표결 일정 이번 창에서도 확인되지 않음" },
+    { "title": "이스라엘군, '무인체계·AI 사단' 12월 초 창설 목표 — 실제 가동 여부 미확인", "outlet": "Times of Israel·Breaking Defense 등", "date": "2026-09-08", "url": "https://timesofisrael.com/zamir-says-idf-to-open-new-unmanned-systems-and-ai-branch-by-december", "note": "7일 창 밖 — 9월 참모총장 발표(12월 초 목표), 이번 창에서 실제 창설·가동 확인 보도 없음, 지속 모니터링" }
+  ]
+}
