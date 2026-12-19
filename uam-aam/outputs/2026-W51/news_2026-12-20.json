@@ -1,0 +1,96 @@
+{
+  "briefing_id": "uam-aam-2026-W51",
+  "collected_at": "2026-12-20",
+  "window": { "from": "2026-12-14", "to": "2026-12-20" },
+  "items": [
+    {
+      "id": 1,
+      "category": 1,
+      "region": "영국",
+      "title": "버티컬 에어로스페이스, 'Valo' eVTOL 기체 레벨 임계설계검토(CDR) 완료",
+      "outlet": "AIN(FutureFlight) / Aviation Week / Vertical Aerospace(투자자 발표)",
+      "date": "2026-12-14",
+      "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/vertical-completes-critical-design-review-valo-evtol",
+      "summary": "버티컬 에어로스페이스가 12월 14일 'Valo' eVTOL의 기체 레벨 임계설계검토(Critical Design Review)를 완료했다고 밝혔다. 이번 검토는 기체 구조·비행제어 및 작동장치·항전·배터리·전기추진장치(EPU)·프로펠러 등 모든 주요 시스템의 설계 기준선을 확정한 것으로, 2027년 첫 인증적합기체(conforming example) 제작 착수가 가능해졌다.",
+      "evidence": "\"Vertical Aerospace has completed the critical design review for its Valo eVTOL aircraft, clearing the way for it to build the first certification-conforming example in 2027\" · \"confirms Valo's aircraft-level design baseline covering all major systems\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "형식증명 목표를 2029년으로 재조정한 뒤에도 CDR을 완료해 제작 단계로 전환, 자금조달 우려 속에서도 개발 일정을 진전시키고 있음을 보여줌"
+    },
+    {
+      "id": 2,
+      "category": 1,
+      "region": "캐나다",
+      "title": "호라이즌 에어크래프트, 하이브리드 'Cavorite X7' 첫 비행 목표 2027년 상반기로 재확인",
+      "outlet": "FlightGlobal",
+      "date": "2026-12-16",
+      "url": "https://www.flightglobal.com/evtol/2026/12/horizon-holds-to-2027-first-flight-target-for-cavorite-x7",
+      "summary": "캐나다 호라이즌 에어크래프트가 12월 16일, 하이브리드 전기식 'Cavorite X7' 비행시험용 1호기 완성 목표를 2027년 상반기로 재확인했다. 1호기는 우선 일반 고정익(CTOL) 형태로만 비행하며, 날개·동체 부품이 조립 중이라고 밝혔다.",
+      "evidence": "\"Horizon plans to finish the first flight-test prototype of its hybrid-electric Cavorite X7 in the first half of 2027\" · \"its wing and fuselage parts are coming together\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "하이브리드 eVTOL 개발사들도 최초 비행 일정이 계속 지연되고 있어, '2026년 상용화 무산'이라는 업계 전반의 흐름이 하이브리드 기체로도 이어지고 있음을 보여줌"
+    },
+    {
+      "id": 3,
+      "category": 2,
+      "region": "UAE",
+      "title": "조비 에비에이션, 두바이 두 버티포트 간 첫 유인 운항 시험비행 완료",
+      "outlet": "WAM(두바이 RTA 공식) / AIN(FutureFlight) / Flying Mag / Zawya",
+      "date": "2026-12-14",
+      "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/joby-flies-first-evtol-route-between-dubai-vertiports",
+      "summary": "두바이 RTA(도로교통청) 주도로 조비 에비에이션이 12월 14일, 두바이국제공항(VDX) 버티포트와 두바이마리나(VMR) 버티포트 간 첫 유인 운항 시험비행을 완료했다. 양 지점에서 1주일간 테스트를 거쳤으며 비행에는 약 10분이 소요됐다.",
+      "evidence": "\"Under the leadership of the Dubai's Roads and Transport Authority (RTA), Joby Aviation, has successfully conducted the first piloted operational test flight\" (WAM, 12.14) · \"the piloted flights followed a week of testing at both sites with Dubai's Roads and Transport Authority\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "두바이 상용 여객 서비스 개시 전 마지막 단계인 버티포트 간 실제 노선 비행을 시작해 2027년 상용화 목표에 한발 더 다가섬"
+    },
+    {
+      "id": 4,
+      "category": 2,
+      "region": "UAE",
+      "title": "두바이 RTA, 최소 3~4개 버티포트로 2027년 상반기 상용 에어택시 서비스 목표 재확인",
+      "outlet": "Khaleej Times",
+      "date": "2026-12-14",
+      "url": "https://www.khaleejtimes.com/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2",
+      "summary": "두바이 RTA 공공교통국 CEO가 12월 14일, 2027년 상반기 상용 에어택시 서비스 개시를 목표로 최소 3개, 많으면 4개 버티포트로 시작할 계획이라고 밝혔다. 두바이국제공항·두바이마리나 2곳은 이미 완공·승인됐고, 3번째(두바이몰 인근)는 2027년 중반 이전 완공 예정이다.",
+      "evidence": "\"Bahrozyan said the RTA hopes to start with at least three vertiports, maybe four, and that more could follow\" · \"the third air taxi vertiport... is expected to be ready before mid-2027\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "상용화 시점에 대한 매체 간 보도가 엇갈리는 가운데, 버티포트 인프라는 단계적으로 구체화되고 있음을 시사"
+    },
+    {
+      "id": 5,
+      "category": 4,
+      "region": "중국",
+      "title": "이항, 2026년 3분기 실적 발표 — 매출 급감·EH216 인도 3대(전년 동기 45대)",
+      "outlet": "GlobeNewswire / Morningstar / Finviz",
+      "date": "2026-12-15",
+      "url": "https://www.morningstar.com/news/globe-newswire/9896140/ehang-reports-third-quarter-2026-unaudited-financial-results",
+      "summary": "이항(EHang)이 12월 15일 2026년 3분기 비감사 실적을 발표했다. 매출은 1,510만 위안(약 220만 달러), 매출총이익률 61.4%를 기록했으며 EH216 시리즈 인도량은 3대로 전년 동기 45대 대비 큰 폭으로 줄었다.",
+      "evidence": "\"total revenue of RMB15.1 million (US$2.2 million), with a gross margin of 61.4%\" · \"delivered three EH216 series aircraft in Q3 2026, compared with 45 units a year earlier\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "중국 당국의 비행 승인 둔화 속에 이항의 인도량이 급감, 중국 저고도경제의 '정책 발표 대비 실제 상업화 속도' 괴리를 보여줌"
+    },
+    {
+      "id": 6,
+      "category": 4,
+      "region": "중국",
+      "title": "이항 인텔리전트, 블랙게이트 주도 RMB11.7억(약 1.74억 달러) 첫 외부 지분투자 유치",
+      "outlet": "GlobeNewswire / Panabee / Morningstar",
+      "date": "2026-12-15",
+      "url": "https://www.morningstar.com/news/globe-newswire/9896139/ehang-announces-rmb117-billion-equity-financing-for-ehang-intelligent",
+      "summary": "이항이 12월 15일, 중국 내 자회사 '이항 인텔리전트'에 대해 상하이 블랙게이트 주도 투자자들로부터 RMB11.7억(약 1.74억 달러) 규모 지분투자를 유치하는 계약을 12월 11일 체결했다고 공시했다. 이항 인텔리전트의 첫 외부 지분투자이며 연 8% 수익률의 엑시트 조건이 포함됐다. 같은 날 독립이사 1인이 사임하고 블랙게이트 측 인사가 이사로 신규 지명됐다.",
+      "evidence": "\"EHang Agrees to RMB1.17 Billion Financing With 8% Annual Exit Return\" · \"EHang Intelligent's first external equity financing\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "매출·인도량 부진 속에서도 외부 자본을 추가 유치해 유동성을 보강하려는 시도로, 중국 eVTOL 기업의 자금조달 전략 변화를 시사"
+    },
+    {
+      "id": 7,
+      "category": 4,
+      "region": "국제",
+      "title": "Aviation Week AAM 종합지수, 주간(~12.15) 3.1% 상승 — 美증시 7주 연속 랠리에 동반",
+      "outlet": "Aviation Week",
+      "date": "2026-12-15",
+      "url": "https://aviationweek.com/aerospace/advanced-air-mobility/aam-stock-composite-climbs-3-market-rally-continues",
+      "summary": "Aviation Week의 AAM(첨단항공모빌리티) 종합 주가지수가 12월 15일(화) 마감 기준 주간 3.1% 상승해 종가 46.07달러를 기록했다. 내년 통화정책 완화 기대 속에 미국 주요 지수가 7주 연속 상승 흐름을 이어가는 데 동반한 결과다.",
+      "evidence": "\"the AAM Stock Composite added another 3.1% during the week ending Dec. 15... closed at $46.07 on Friday, Dec. 15\" · \"U.S. equity indexes had rallied for seven straight weeks\" (스니펫 기준, 원문 미검증, 전문은 구독 필요)",
+      "why_it_matters": "전주(~12.8) 3% 하락 후 반등하며 업계 주가 변동성이 지속 — 실제 상용화 지연(이항 인도량 급감 등)과 투자심리 간 괴리가 이어짐"
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "'네오 K-UAM 그랜드챌린지(Neo GC)' 공식 출범 및 '파트너링 데이' 개최", "outlet": "헤럴드경제 / 국토교통부", "date": "불명확(12월 중 예정, 3주 연속 모니터링)", "url": "https://biz.heraldcorp.com/article/10930107", "note": "국토부가 '12월 공식 출범'을 예고했으나 이번 주(12.14~12.20)에도 구체적 출범일·장소가 확인되지 않아 제외, 다음 주 재확인 필요" },
+    { "title": "에어쇼차이나 2026 eVTOL 수주 러시(레인지 에비에이션 270대, 블루벡터 100여대 등)", "outlet": "AIN(FutureFlight) / CLS / Bastille Post", "date": "2026-12-07~12-11", "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-11/airshow-china-brings-evtol-orders-and-passenger-tiltrotor", "note": "에어쇼차이나(12.7 개막) 기간 보도로 수집 창(12.14~12.20) 이전 — 중국 eVTOL 수주 동향으로 계속 모니터링 필요" },
+    { "title": "이항·GBT, eVTOL 초고속 충전(2시간→10분) 공동 개발", "outlet": "미확인 매체", "date": "불명확", "url": "https://eepower.com/news/category/transportation/air/", "note": "보도일자를 특정하지 못해 제외, 중국 충전 인프라 기술 동향으로 모니터링 대상" }
+  ]
+}
