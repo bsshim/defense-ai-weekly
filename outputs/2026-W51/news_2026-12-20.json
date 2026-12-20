@@ -1,0 +1,110 @@
+{
+  "briefing_id": "defense-ai-2026-W51",
+  "collected_at": "2026-12-20",
+  "window": { "from": "2026-12-14", "to": "2026-12-20" },
+  "items": [
+    {
+      "id": 1,
+      "category": 1,
+      "region": "미국",
+      "title": "美 국방부, 분류망 AI 컴퓨팅 확충에 500억 달러 추가 예산 요청",
+      "outlet": "Washington Post(보도) · Anadolu Agency 등",
+      "date": "2026-12-15",
+      "url": "https://aa.com.tr/en/americas/pentagon-seeks-additional-50b-to-expand-ai-computing-capabilities-report/4160789",
+      "summary": "워싱턴포스트는 12월 15일, 트럼프 행정부가 국방부의 분류망 AI 컴퓨팅 역량 확충을 위해 의회에 약 500억 달러의 추가 예산을 요청했다고 보도했다.",
+      "evidence": "국방부 연구·공학 담당 책임자 에밀 마이클은 500억 달러가 민간 빅테크의 AI 투자 규모에 비하면 '작은 일부'라고 밝혔다고 보도됨. 이 요청은 기존 회계연도 2027 예산의 '소버린 AI 인프라'(460억달러, 'AI 아스널' 294억달러 포함) 요청과는 별도의 보충 예산 요청으로 전해짐 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "美 국방 AI 예산이 분류 네트워크 컴퓨팅 인프라 확충에 집중되는 흐름을 보여주며, 의회 승인 여부가 불확실한 가운데 민간 AI 투자와의 격차가 예산 논의의 핵심 쟁점으로 부상했음을 시사한다."
+    },
+    {
+      "id": 2,
+      "category": 1,
+      "region": "미국",
+      "title": "헤그세스 美국방장관, 'Elite 8' 자율·대드론 8개 제품라인 발표 — Project Agincourt 산업의날, 117억 달러 규모",
+      "outlet": "DefenseScoop · Breaking Defense · sUAS News 등",
+      "date": "2026-12-15",
+      "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+      "summary": "피트 헤그세스 국방장관이 12월 15일 버지니아주 레스턴에서 열린 'Project Agincourt' 산업의날 행사에서 '드론 지배(Drone Dominance)' 프로그램을 확대하는 자율·대드론 8개 제품라인('Elite 8')을 공개했다. 공격드론·드론보트·지상드론·대드론체계를 포괄하며, 회계연도 2027 예산 요청 기준 총 117.2억 달러 규모로 보도됐다.",
+      "evidence": "보도에 따르면 대드론체계(counter-UAS) 라인이 49억 달러로 8개 라인 중 최대 규모이며, Project Agincourt는 2027년 10월 출범 목표인 4성급 자율전쟁사령부(AUTOWARCOM) 창설 전 단계의 가속화 조치로 전해짐. 헤그세스는 각 체계를 실제 운용자가 시험·평가해 우승 체계를 대량 조달할 것이라고 밝힘 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "미 국방부의 자율무기·대드론 프로그램이 예산·조직 양면에서 구체화되고 있으나, 의회의 예산 승인 여부에 따라 실현 속도가 좌우될 수 있음을 보여준다."
+    },
+    {
+      "id": 3,
+      "category": 1,
+      "region": "미국",
+      "title": "美 하원, AUTOWARCOM 창설 조항 포함 NDAA 2027 세 번째 부결(205대216) — 65년 연속 입법 기록 위태",
+      "outlet": "Roll Call · Stars and Stripes · The Defense Post 등",
+      "date": "2026-12-16",
+      "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+      "summary": "미 하원이 12월 16일 국방수권법(NDAA) 2027년안을 205대216으로 부결시켰다. 공화당 15명이 이탈해 민주당과 함께 반대표를 던졌으며, 이번 회계연도 법안으로는 세 번째 부결이다.",
+      "evidence": "법안에는 헤그세스 장관이 9월 30일 지시한 4성급 자율전쟁사령부(AUTOWARCOM)를 상원 인준 사령관이 지휘하도록 하는 조항(Section 904)이 포함돼 있었다고 보도됨. 민주당은 이란 군사작전 관련 전쟁자금 제한을 요구하며 반대했다고 전해짐. Roll Call은 65년 연속 이어진 NDAA 입법 기록이 처음으로 끊길 위험에 처했다고 보도함 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "자율전쟁사령부 설치의 법적 근거가 담긴 NDAA가 연속 부결되면서, 미 자율무기 프로그램의 조직적 기반 마련이 예산 문제와 별개로 정치적 교착에 부딪혔음을 보여준다."
+    },
+    {
+      "id": 4,
+      "category": 2,
+      "region": "중국",
+      "title": "제16회 주하이 에어쇼 폐막 — AI 드론스웜·전자전 무인기 대거 공개, 298억 위안(약 440억 달러) 계약 체결",
+      "outlet": "CGTN · China Daily · SCMP 등",
+      "date": "2026-12-14",
+      "url": "https://news.cgtn.com/news/2026-12-14/China-s-flagship-airshow-concludes-with-298-billion-yuan-in-deals-1SRh2CGJntC/p.html",
+      "summary": "12월 7일부터 13일까지 열린 제16회 주하이 에어쇼(중국국제항공우주박람회)가 12월 14일 298억 위안(약 440억 달러) 규모의 협력계약 체결로 폐막했다. 이번 행사에서는 대량생산형 드론스웜·공격드론·전자전 드론이 대거 전시됐다.",
+      "evidence": "주최측은 폐막 기준 누적 계약규모가 298억 위안이라고 밝혔으며, CETC의 수출형 드론스웜 'ATLUSS-A180', 1,000여 기 규모 드론스웜의 400기 공격 방어 시뮬레이션 등이 전시됐다고 보도됨. 다만 해당 시뮬레이션은 실사격이 아닌 영상 시연이었다는 지적도 있음 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "중국이 자국 방산전시회를 통해 AI 드론스웜 수출역량을 대규모 계약 실적으로 입증하려 하면서, 드론스웜 수출경쟁이 중국 방산수출 전략의 핵심축으로 굳어지고 있음을 보여준다."
+    },
+    {
+      "id": 5,
+      "category": 3,
+      "region": "러시아·우크라이나",
+      "title": "러시아, 키이우 공습에 AI 표적인식 드론 'Susanin' 확산 사용 — 민간인 피해 우려 확대",
+      "outlet": "The Defense Post",
+      "date": "2026-12-15",
+      "url": "https://thedefensepost.com/2026/12/15/russia-expands-ai-drone-targeting/",
+      "summary": "더디펜스포스트는 12월 15일, 러시아가 키이우 공격에 목표물을 AI로 식별하는 'Susanin' 시스템을 탑재한 드론의 사용을 확대하고 있다고 보도했다. 우크라이나 대통령실 고문도 최근 키이우 중심부 공격에 쓰인 일부 드론이 이 시스템을 탑재했다고 확인했다.",
+      "evidence": "분석가 이반 루즈긴은 12월 초 키이우 주간 공습에 사용된 제트동력 드론의 25~33%가 AI 탑재형으로 추정된다고 밝혔으며, 뉴욕타임스는 이번 공격이 러시아 드론이 AI로 목표를 스스로 탐색·선택한 최초의 기록 사례일 수 있다고 보도함 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "AI 표적인식이 민간시설과 군사시설을 구분하지 못할 위험이 지적되면서, 러시아의 AI 드론 확산이 민간인 피해 확대 우려로 직결되고 있음을 보여준다."
+    },
+    {
+      "id": 6,
+      "category": 4,
+      "region": "폴란드·독일",
+      "title": "폴란드, 獨 Quantum Systems 'Vector' AI 정찰드론 수십 대 도입 계약 — 실전시험 거쳐 선정",
+      "outlet": "The Defense Post · Quantum Systems(공식 발표) 등",
+      "date": "2026-12-14",
+      "url": "https://thedefensepost.com/2026/12/14/poland-vector-ai-drone/",
+      "summary": "폴란드 군비청이 12월 12일 독일 Quantum Systems의 AI 정찰드론 'Vector' 수십 대 도입 계약에 서명했으며, Quantum Systems가 12월 14일 이를 공식 발표했다. 폴란드군의 광범위한 운용시험·야전평가를 거쳐 선정됐다.",
+      "evidence": "계약에는 훈련·정비·지원과 함께 회사의 'MOSAIC UXS' 소프트웨어가 포함됐다고 전해지며, 정확한 계약 금액과 수량, 인수 군종은 공개되지 않았고 납품은 2026년 말까지 완료될 예정이라고 보도됨 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "폴란드가 자체 실전시험 결과를 바탕으로 독일산 AI 정찰드론을 선택하면서, 동유럽 국가들의 AI 무인정찰체계 도입이 검증 기반 조달로 이행되고 있음을 보여준다."
+    },
+    {
+      "id": 7,
+      "category": 4,
+      "region": "한국",
+      "title": "'50만 드론전사' 양성 1주년 평가 — 자격증 취득 증가에도 전투력은 물음표, 'AX 스프린트' 사업 추진 중",
+      "outlet": "Dealsite",
+      "date": "2026-12-14",
+      "url": "https://dealsite.co.kr/articles/174462",
+      "summary": "딜사이트는 12월 14일, 국방부의 '50만 드론전사' 양성 정책 시행 1주년을 평가하며 드론 자격증 취득자는 늘었으나 실제 전투력에는 의문이 제기된다고 보도했다. 국방부는 2027년까지 400억 원을 투입하는 'AX 스프린트' 사업을 통해 드론 영상의 3D 지도화 등 20개 과제를 추진 중이라고 전했다.",
+      "evidence": "기사는 실기시험이 없는 자격증 취득을 성과로 꼽은 점과 소부대 단위 실전 운용능력 검증이 여전히 과제로 남아있다는 점을 지적했다고 전해짐 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "'드론전사' 양성이 자격증 취득 중심에서 실전 전투력 검증 단계로 전환해야 한다는 과제가 1주년 평가에서 공식 제기되며, AI·드론 전력화의 질적 전환 필요성을 보여준다."
+    },
+    {
+      "id": 8,
+      "category": 4,
+      "region": "한국",
+      "title": "마키나락스-LIG시스템, 국방·제조 AI 공동사업 발굴 업무협약(MOU) 체결",
+      "outlet": "ZDNet Korea",
+      "date": "2026-12-16",
+      "url": "https://zdnet.co.kr/view?no=20261216092848",
+      "summary": "AI 기업 마키나락스가 LIG시스템과 국방·제조 분야 AI 협력을 위한 업무협약(MOU)을 12월 16일 체결했다고 밝혔다. 양사는 국방 정보체계·사물인터넷(IoT) 등 5개 분야에서 AI 핵심기술 과제를 공동 기획·개발하기로 했다.",
+      "evidence": "LIG시스템의 정보체계 사업 역량과 마키나락스의 AI 운영체제 '런웨이(Runway)'를 연계해 국방·제조 현장에 AI를 실제 적용하는 과정을 단축하는 데 초점을 맞췄다고 전해짐. 마키나락스는 앞서 4월에도 별도 계열사인 LIG D&A와 국방 AI MOU를 체결한 바 있음 (스니펫 기준, 원문 미검증).",
+      "why_it_matters": "국내 AI 전문기업과 방산 정보체계 기업 간 협력이 LIG그룹 내 복수 계열사로 확대되면서, 국방 AI 적용을 위한 산업 생태계 저변이 넓어지고 있음을 보여준다."
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "美 자율전쟁사령부(AUTOWARCOM) 4성 지휘관 인선 지속 미확정", "outlet": "Military Times·The War Zone 등", "date": "2026-09-30", "url": "https://www.militarytimes.com/news/your-military/2026/09/30/hegseth-announces-new-four-star-command-for-autonomous-warfare/", "note": "7일 창 밖 — 9월 30일 발표 이후 지휘관 인선 여부 이번 창에서도 확인되지 않음, 지속 모니터링" },
+    { "title": "코난테크놀로지, 국방정보분석 AI '아르고엑스(ARGO-X)' 12월 정식 출시 예정", "outlet": "ZDNet Korea 등", "date": "2026-11-13", "url": "https://zdnet.co.kr/view?no=20261113102516", "note": "7일 창 밖 — 11월 13일 국방AI서밋 공개, 12월 출시 예정이나 이번 창에서 실제 출시 발표 확인되지 않음" },
+    { "title": "이스라엘군, '무인체계·AI 사단' 12월 초 창설 목표 — 실제 가동 여부 미확인", "outlet": "Times of Israel·Breaking Defense 등", "date": "2026-09-08", "url": "https://timesofisrael.com/zamir-says-idf-to-open-new-unmanned-systems-and-ai-branch-by-december", "note": "7일 창 밖 — 9월 참모총장 발표(12월 초 목표), 이번 창에서도 실제 창설·가동 확인 보도 없음, 지속 모니터링" },
+    { "title": "Oracle-Palantir, NATO DIANA·Maven Smart System 연계 AI 혁신 협력 결과 공개", "outlet": "Oracle(공식 발표)·esut.de 등", "date": "2026-12-09", "url": "https://www.oracle.com/news/announcement/oracle-and-palantir-accelerate-nato-warfighting-innovation-2026-12-09/", "note": "7일 창 밖(12/9) — NATO MSS 기반 AI 도구 10개사 공동개발 6개월 성과 발표, 다음 창 후속 확인 필요" },
+    { "title": "우크라이나군, 'Klyn' 드론 군집기술 첫 실전 투입(단일 운용자 통제)", "outlet": "Kyiv Independent·United24 Media 등", "date": "2026-12-11", "url": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/", "note": "7일 창 밖(12/11) — 429여단 아킬레스 부대 최초 실전 사용, 확전 여부 지속 모니터링" }
+  ]
+}
