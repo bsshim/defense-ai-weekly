@@ -1,0 +1,61 @@
+{
+  "briefing_id": "uam-aam-2026-W52",
+  "collected_at": "2026-12-27",
+  "window": { "from": "2026-12-21", "to": "2026-12-27" },
+  "items": [
+    {
+      "id": 1,
+      "category": 3,
+      "region": "호주",
+      "title": "호주 정부, 첫 '국가 첨단항공모빌리티(AAM) 전략' 발표",
+      "outlet": "호주 인프라부(Department of Infrastructure) / Urban Air Mobility News",
+      "date": "2026-12-21",
+      "url": "https://www.infrastructure.gov.au/department/media/news/preparing-australia-future-aviation",
+      "summary": "호주 정부가 12월 21일 자국 첫 '국가 첨단항공모빌리티(AAM) 전략'을 발표했다. 지역·도시 간 연결성 재구상, 경제적 가치 극대화, 시장·인프라 공동계획 등 3대 중점분야를 설정했으며, 2027년 중 주·준주 정부 및 업계와 협의해 후속 'AAM 행동계획'을 마련할 계획이다.",
+      "evidence": "\"Preparing Australia for the future of aviation\" · \"On December 21 the Australian Government released its first National Advanced Air Mobility Strategy\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "호주가 국가 차원의 AAM 전략을 공식화하며 저고도 공역 통합(에어서비스 호주의 운용개념 개발 포함)에 착수, 2028년 초기 상용화를 목표로 하는 K-UAM과 유사한 국가전략 수립 경쟁이 전 세계로 확산되고 있음을 보여줌"
+    },
+    {
+      "id": 2,
+      "category": 1,
+      "region": "중국",
+      "title": "오토플라이트, 연 2,000대 생산 목표 쿤산 eVTOL 생산기지 착공",
+      "outlet": "CnEVPost",
+      "date": "2026-12-22",
+      "url": "https://cnevpost.com/2026/12/22/autoflight-breaks-ground-evtol-production-base",
+      "summary": "중국 오토플라이트(AutoFlight)가 12월 22일 장쑤성 쿤산시 뎬산후진에 완공 시 연 2,000대 생산능력을 갖추는 '그린항공산업단지' 생산기지 착공식을 가졌다. 전용 시험 연구소, 완기체 시험시설과 복합재 성형·부품 조립·도장·최종 조립 라인이 포함된다. CATL이 12월 17일 공시 기준 오토플라이트 지분 30.40%를 보유 중이며 양사 협력이 심화되고 있다.",
+      "evidence": "\"AutoFlight has broken ground on a production base with an annual capacity of 2,000 aircraft once completed\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "중국 eVTOL 업체가 양산 체제 구축에 본격 착수, CATL 등 배터리·자본과 결합한 수직계열화로 대량생산 경쟁력을 조기에 확보하려는 전략을 시사"
+    },
+    {
+      "id": 3,
+      "category": 1,
+      "region": "브라질",
+      "title": "이브 에어 모빌리티, 시제기 날개양력 완전 전환비행 성공",
+      "outlet": "PR Newswire / Morningstar",
+      "date": "2026-12-22",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261222fl25562/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight",
+      "summary": "브라질 이브 에어 모빌리티(Eve Air Mobility)가 12월 22일, 엔지니어링 시제기가 수직이착륙 상태에서 날개양력(wing-borne) 비행으로 완전 전환하는 데 성공했다고 밝혔다. 총 8회 시험비행 중 마지막 비행에서 85노트(약 157km/h) 속도의 지속 날개양력 비행을 달성했다. 2027년 브라질 엠브라에르 공장에서 인증적합 시제기 6대 조립에 착수, 2028년 말 형식증명을 목표로 한다.",
+      "evidence": "\"the prototype reached 85 knots... and sustained wing-borne flight in the last of eight test flights\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "남미발 eVTOL 개발사도 핵심 비행전환 기술 검증 단계를 통과해 전 세계 '빅3(조비·아처·베타)' 외 개발사들의 기술 격차가 좁혀지고 있음을 보여줌"
+    },
+    {
+      "id": 4,
+      "category": 1,
+      "region": "중국",
+      "title": "중국 eVTOL 업체들, 여객용 형식증명 목표 2027~2028년으로 잇따라 재조정",
+      "outlet": "MarketScale (36Kr 인용)",
+      "date": "2026-12-23",
+      "url": "https://www.marketscale.com/industries/transportation/chinas-air-taxi-makers-push-passenger-certification-into-2027-and-2028",
+      "summary": "12월 23일(24일 갱신) 보도에 따르면 지리(Geely) 계열 에어로푸지아 AE200, TCab E20, 볼란트 VE25-100 등 중국 주요 eVTOL 개발사들이 여객용 형식증명 목표를 당초 2026년에서 2027년으로, 일부는 2028년으로 재조정했다. 2027년 1월 1일 발효되는 신규 인증기준(CCAR-21-R6)과 공급망 서류 작업 부담이 지연 원인으로 지목됐다.",
+      "evidence": "\"Aerofugia's AE200, TCab's E20 and Volant's VE25-100 now target 2027 for passenger eVTOL type certification, and some rivals aim at 2028\" · \"CCAR-21-R6 takes effect January 1, 2027\" (스니펫 기준, 원문 미검증)",
+      "why_it_matters": "중국 역시 2026년을 '여객 상용화 원년'으로 못 박았던 목표가 무산되며, 인증 일정 지연이 미국·유럽뿐 아니라 중국에서도 업계 공통 현상임을 재확인"
+    }
+  ],
+  "excluded_out_of_window": [
+    { "title": "국토교통부, 'UAM 초기 시범운용모델 운영기준' 마련 및 'Neo K-UAM 그랜드챌린지(Neo GC)' 출범", "outlet": "헤럴드경제", "date": "불명확(12월 중, 4주 연속 모니터링)", "url": "https://biz.heraldcorp.com/article/10960863", "note": "국토부가 Neo GC 출범·파트너링데이를 '12월 중' 예고했으나 이번 주(12.21~12.27)에도 정확한 출범일이 확인되지 않아 제외, 다음 주 재확인 필요" },
+    { "title": "일본 스카이드라이브, 83억엔 규모 투자 유치", "outlet": "AK&M", "date": "2026-12-18", "note": "보도일 12.18로 수집 창(12.21~12.27) 이전", "url": "https://www.akm.ru/eng/news/japanese-startup-skydrive-has-raised-8-3-billion-yen-in-a-funding-round/" },
+    { "title": "코리아에어포트공사, 스카이포츠 인프라와 버티포트 개발 MOU 체결", "outlet": "Urban Air Mobility News", "date": "2026-12-16~12-19(불명확)", "url": "https://www.urbanairmobilitynews.com/", "note": "보도일이 수집 창 이전이거나 특정되지 않아 제외, 한국 버티포트 인프라 동향으로 모니터링" },
+    { "title": "혼다, 신규 eVTOL 형상 CG 영상 공개", "outlet": "Urban Air Mobility News", "date": "불명확", "url": "https://www.urbanairmobilitynews.com/air-taxis/honda-shows-cg-footage-of-its-new-evtol-configuration/", "note": "보도일자를 특정하지 못해 제외, 완성차업체 eVTOL 형상 전환 동향으로 모니터링" }
+  ]
+}
